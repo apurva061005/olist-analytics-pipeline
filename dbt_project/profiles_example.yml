@@ -1,0 +1,17 @@
+# This file is a REFERENCE only.
+# dbt actually looks for profiles.yml in ~/.dbt/profiles.yml (or wherever
+# DBT_PROFILES_DIR points), NOT inside the project folder.
+# Copy this content there and adjust if your credentials differ.
+
+olist_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost      # use 'warehouse' instead if running dbt from inside the airflow container
+      user: olist_user
+      password: olist_pass
+      port: 5432
+      dbname: olist_warehouse
+      schema: dbt_dev
+      threads: 4
