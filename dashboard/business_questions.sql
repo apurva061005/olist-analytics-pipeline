@@ -36,7 +36,6 @@ order by 1;
 
 
 -- Q4: RFM inputs - Recency, Frequency, Monetary per customer
--- (build the actual RFM scoring/segmentation in Python/pandas on top of this)
 select
     c.customer_unique_id,
     max(f.order_date) as last_order_date,
