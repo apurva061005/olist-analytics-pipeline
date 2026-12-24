@@ -1,6 +1,4 @@
--- Run these against the `marts` schema after dbt has built fact_order_items
--- and the dimension tables. Each answers one of the business questions
--- from the README.
+
 
 -- Q1: Revenue and average review score by product category
 select
